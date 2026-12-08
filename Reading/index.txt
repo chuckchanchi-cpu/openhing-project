@@ -16,4 +16,8 @@
 2026-12-01_閱讀_英文_VitaminD_P6.md
 2026-12-03_閱讀_中文_服飾與人的關係對談.md
 2026-12-03_閱讀_中文_衣服的故事_P6訓練版.md
+2026-12-08_閱讀_英文_AmazonBasicIncome.md
+2026-12-08_閱讀_英文_AmazonBasicIncome_P6.md
+2026-12-08_閱讀_英文_GeneControl.md
+2026-12-08_閱讀_英文_GeneControl_P6.md
 README.md
