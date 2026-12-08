@@ -16,11 +16,11 @@ However, scientists say we need more evidence before we can be sure. A bigger tr
 ## 閱讀理解（8 題・四選一）
 
 ### Q1（主旨）
-這篇文章主要講甚麼？
-- A. 亞馬遜的動物名單
-- B. 用派錢方式幫助保護雨林
-- C. 秘魯的天氣
-- D. 如何種薑
+What is this article mainly about?
+- A. A list of Amazon animals
+- B. Paying people to help protect the rainforest
+- C. The weather in Peru
+- D. How to grow ginger
 
 **答案：** B
 **文中依據：** 第二段 "pay people to protect the trees"。
@@ -28,11 +28,11 @@ However, scientists say we need more evidence before we can be sure. A bigger tr
 **⚠️陷阱：** A/C/D 只係細節。
 
 ### Q2（細節）
-"Indigenous people" 指：
-- A. 外國遊客
-- B. 原住民（一直居住當地的居民）
-- C. 伐木工人
-- D. 政府官員
+"Indigenous people" refers to:
+- A. foreign tourists
+- B. native people who have always lived in the area
+- C. loggers
+- D. government officials
 
 **答案：** B
 **文中依據：** "The rainforest … is also home to Indigenous people"。
@@ -40,7 +40,7 @@ However, scientists say we need more evidence before we can be sure. A bigger tr
 **⚠️陷阱：** C 係對立面。
 
 ### Q3（細節）
-參加者每月收到約：
+Participants receive about how much each month?
 - A. $37
 - B. $87
 - C. $1200
@@ -52,11 +52,11 @@ However, scientists say we need more evidence before we can be sure. A bigger tr
 **⚠️陷阱：** 1200 係人數。
 
 ### Q4（詞義）
-"deforestation" 意思是：
-- A. 種植樹木
-- B. 砍伐森林（樹木被清除）
-- C. 保護森林
-- D. 森林大火
+"Deforestation" means:
+- A. planting trees
+- B. cutting down forests (trees being cleared)
+- C. protecting forests
+- D. forest fires
 
 **答案：** B
 **文中依據：** "people cut down the trees to sell the land. This is called deforestation"。
@@ -64,11 +64,11 @@ However, scientists say we need more evidence before we can be sure. A bigger tr
 **⚠️陷阱：** A/C 恰好係反面。
 
 ### Q5（因果）
-點解收錢後當地人較少賣地？
-- A. 因為法律禁止
-- B. 因為有了足夠收入，不用賣地給伐木者
-- C. 因為土地變差
-- D. 因為搬家
+Why do the locals sell less land after receiving the money?
+- A. Because the law bans it
+- B. Because with enough income they don't need to sell land to loggers
+- C. Because the land got worse
+- D. Because they moved away
 
 **答案：** B
 **文中依據：** "when people have enough money, they do not need to sell their land to loggers"。
@@ -76,7 +76,7 @@ However, scientists say we need more evidence before we can be sure. A bigger tr
 **⚠️陷阱：** A 無中生有。
 
 ### Q6（細節）
-試驗結果中，幾多人參與保育活動（如種樹）？
+In the trial results, how many people joined conservation activities such as planting trees?
 - A. 50%
 - B. 90%
 - C. 100%
@@ -88,11 +88,11 @@ However, scientists say we need more evidence before we can be sure. A bigger tr
 **⚠️陷阱：** 唔好答 100%。
 
 ### Q7（逆向・NOT）
-下列哪項**不是**文中提到的？
-- A. 金錢改善了糧食安全
-- B. 參加者可以自由花錢
-- C. 派錢已完全解決雨林問題
-- D. 三月會開始更大的試驗
+Which of the following is NOT mentioned in the article?
+- A. Money improved food security
+- B. Participants can spend the money freely
+- C. Payments have completely solved the rainforest problem
+- D. A larger trial will start in March
 
 **答案：** C
 **文中依據：** "scientists say we need more evidence" — 問題未完全解決。
@@ -100,11 +100,11 @@ However, scientists say we need more evidence before we can be sure. A bigger tr
 **⚠️陷阱：** A/B/D 全部有提。
 
 ### Q8（深層意思）
-結尾「when we care for people, they care for nature」想表達：
-- A. 人類與自然無關
-- B. 幫助人生活，他們自然會保護大自然
-- C. 金錢萬能
-- D. 只要立例就行
+What does "when we care for people, they care for nature" express?
+- A. Humans and nature are unrelated
+- B. When people's lives are cared for, they naturally protect nature
+- C. Money solves everything
+- D. Laws alone are enough
 
 **答案：** B
 **文中依據：** 全文主旨＋結句點題。

@@ -24,11 +24,11 @@ His team succeeded in making a lasting one by linking parts of three different n
 ## 閱讀理解（8 題・四選一）
 
 ### Q1（主旨）
-這篇文章主要討論：
-- A. 肝炎疫苗的售價
-- B. 表觀基因編輯（epigenome editing）的原理與人體試驗成果
-- C. DNA 的發現歷史
-- D. 巴黎會議的旅遊見聞
+What is this article mainly about?
+- A. The price of hepatitis B vaccines
+- B. The principles of epigenome editing and its human trial results
+- C. The history of the discovery of DNA
+- D. Sightseeing at a conference in Paris
 
 **答案：** B
 **文中依據：** 開首「The first human trials of such epigenome editing are producing promising results」＋全文圍繞其原理與試驗。
@@ -36,10 +36,10 @@ His team succeeded in making a lasting one by linking parts of three different n
 **⚠️陷阱：** A/D 只係配角；C 唔關事。
 
 ### Q2（細節）
-全球感染乙肝病毒的人數約：
-- A. 100 萬
-- B. 2.5 億
-- C. 25 億
+About how many people worldwide have been infected with the hepatitis B virus?
+- A. 1 million
+- B. 250 million
+- C. 2.5 billion
 - D. 9000
 
 **答案：** B
@@ -48,11 +48,11 @@ His team succeeded in making a lasting one by linking parts of three different n
 **⚠️陷阱：** 1 million/year 係死亡數，唔係感染數。
 
 ### Q3（因果/細節）
-點解免疫系統無法完全清除乙肝？
-- A. 病人唔食藥
-- B. 病毒以環狀 DNA 形式潛伏喺肝細胞內
-- C. 疫苗無效
-- D. 病毒唔會複製
+Why can't the immune system completely get rid of hepatitis B?
+- A. Patients do not take their medicine
+- B. The virus persists as circular loops of viral DNA inside liver cells
+- C. Vaccines do not work
+- D. The virus cannot copy itself
 
 **答案：** B
 **文中依據：** "the virus persists in the form of circular loops of viral DNA inside liver cells"。
@@ -60,11 +60,11 @@ His team succeeded in making a lasting one by linking parts of three different n
 **⚠️陷阱：** C 係錯敘述（疫苗可以預防，只係冇好治療）。
 
 ### Q4（詞義）
-"persists" in "the virus persists" 最接近意思：
-- A. 消失
-- B. 繼續存在
-- C. 變種
-- D. 逃跑
+The word "persists" in "the virus persists" is closest in meaning to:
+- A. disappears
+- B. continues to exist
+- C. mutates
+- D. escapes
 
 **答案：** B
 **文中依據：** 上下文「免疫系統清除唔到」→ 病毒繼續存在。
@@ -72,11 +72,11 @@ His team succeeded in making a lasting one by linking parts of three different n
 **⚠️陷阱：** 唔好望文生義答 C。
 
 ### Q5（推論）
-點解唔用傳統 CRISPR「剪」DNA？
-- A. 太貴
-- B. 雙鏈切割可能錯誤接合，引致染色體異常甚至癌症
-- C. 太慢
-- D. 政府禁止
+Why don't scientists use traditional CRISPR to "cut" the viral DNA?
+- A. It is too expensive
+- B. Double-strand cuts may join wrongly, causing chromosome abnormalities or even cancer
+- C. It is too slow
+- D. The government bans it
 
 **答案：** B
 **文中依據：** "Making double-strand cuts in DNA increases the chance of the wrong ends being joined together, potentially causing chromosome abnormalities and even cancer"。
@@ -84,11 +84,11 @@ His team succeeded in making a lasting one by linking parts of three different n
 **⚠️陷阱：** A/C/D 無中生有。
 
 ### Q6（細節）
-methylation（甲基化）嘅作用係：
-- A. 剪斷 DNA
-- B. 阻止細胞讀取基因（而唔改動序列）
-- C. 令細胞變成肌肉
-- D. 殺死病毒
+What does methylation do?
+- A. It cuts the DNA
+- B. It stops cells from reading genes without altering the sequence
+- C. It turns cells into muscle
+- D. It kills viruses
 
 **答案：** B
 **文中依據：** "attaching methyl tags to DNA … can stop cells reading genes without altering the underlying sequence"。
@@ -96,11 +96,11 @@ methylation（甲基化）嘅作用係：
 **⚠️陷阱：** C 係表觀變化嘅例子，唔係 methylation 定義。
 
 ### Q7（逆向・NOT）
-下列哪項**不是**表觀基因編輯的特點？
-- A. 可以不切割 DNA
-- B. 可能可逆轉
-- C. 可以修正致病基因突變
-- D. 乙肝試驗達 97-99% 抑制
+Which of the following is NOT a feature of epigenome editing?
+- A. It can work without cutting DNA
+- B. It may prove to be reversible
+- C. It can correct disease-causing mutations
+- D. The hepatitis B trial achieved 97-99% repression
 
 **答案：** C
 **文中依據：** 末段 "What it can't do is correct disease-causing mutations"。
@@ -108,11 +108,11 @@ methylation（甲基化）嘅作用係：
 **⚠️陷阱：** A/B/D 全部有提。
 
 ### Q8（深層/態度）
-Martine Rots 認為表觀基因編輯最獨特的優點是：
-- A. 最平
-- B. 可逆轉（reversible）＋無切割 DNA 的風險
-- C. 已經量產
-- D. 可取代所有手術
+According to Martine Rots, what is the most unique advantage of epigenome editing?
+- A. It is the cheapest
+- B. It is reversible and carries no DNA-cutting risks
+- C. It is already mass-produced
+- D. It can replace all surgery
 
 **答案：** B
 **文中依據：** "It may prove to be reversible … without the risks of cutting DNA"。

@@ -22,11 +22,11 @@ Others caution that short-term interventions can be destabilising unless they ar
 ## 閱讀理解（8 題・四選一）
 
 ### Q1（主旨）
-這篇文章主要討論：
-- A. 亞馬遜的旅遊景點
-- B. 用基本收入（直接派錢）試驗保護雨林
-- C. 黃金的價格
-- D. 英國大學排名
+What is this article mainly about?
+- A. Tourist spots in the Amazon
+- B. A basic income (cash payment) trial to protect the rainforest
+- C. The price of gold
+- D. UK university rankings
 
 **答案：** B
 **文中依據：** 題目＋首段 "direct payments … protect their homes … fresh approach to conservation"。
@@ -34,7 +34,7 @@ Others caution that short-term interventions can be destabilising unless they ar
 **⚠️陷阱：** C 只係威脅之一。
 
 ### Q2（細節）
-正式試驗每人每月收到約：
+How much does each person receive per month in the full trial?
 - A. $37
 - B. $87
 - C. $1200
@@ -46,11 +46,11 @@ Others caution that short-term interventions can be destabilising unless they ar
 **⚠️陷阱：** $37 係 pilot 舊制（每兩月）；1200 係人數。
 
 ### Q3（細節）
-試點計劃（pilot）的成果包括：
-- A. 參加者多了 90% 收入
-- B. 90% 參加者參與保育活動（如重植樹木）
-- C. 雨林面積增加 90%
-- D. 派錢令 90% 人搬走
+The results of the pilot scheme included:
+- A. participants' income rose by 90%
+- B. 90% of participants took part in conservation activities such as reforestation
+- C. the rainforest area increased by 90%
+- D. the payments made 90% of people move away
 
 **答案：** B
 **文中依據：** "led to 90 per cent of participants engaging in conservation activities such as reforestation"。
@@ -58,11 +58,11 @@ Others caution that short-term interventions can be destabilising unless they ar
 **⚠️陷阱：** A/C/D 偷換主語。
 
 ### Q4（因果）
-點解當地人收錢後較少賣地俾伐木者？
-- A. 因為法律禁止
-- B. 因為額外收入同財務保障降低賣地誘因
-- C. 因為伐木者搬走
-- D. 因為土地變差
+Why are locals less likely to sell their land to loggers after receiving the money?
+- A. Because the law bans it
+- B. Because the extra income and financial security reduce the temptation to sell
+- C. Because the loggers moved away
+- D. Because the land got worse
 
 **答案：** B
 **文中依據：** "by providing this extra income and financial security, they will be less likely to sell or lease land to loggers"。
@@ -70,11 +70,11 @@ Others caution that short-term interventions can be destabilising unless they ar
 **⚠️陷阱：** A 無中生有。
 
 ### Q5（詞義）
-"unconditional" in "unconditional cash payments" 最接近意思：
-- A. 有條件限制
-- B. 不設條件
-- C. 借貸
-- D. 要還
+The word "unconditional" in "unconditional cash payments" is closest in meaning to:
+- A. with conditions and limits
+- B. without conditions
+- C. a loan
+- D. must be repaid
 
 **答案：** B
 **文中依據：** 後文 "They could spend the cash however they liked" — 唔使交代用途。
@@ -82,11 +82,11 @@ Others caution that short-term interventions can be destabilising unless they ar
 **⚠️陷阱：** A 恰好係反面。
 
 ### Q6（逆向・NOT）
-下列哪項**不是**科學家對基本收入證據的疑慮？
-- A. 缺乏嚴謹監測
-- B. 沒有對照組
-- C. 派錢金額太高
-- D. 難以得出確切結論
+Which of the following is NOT a concern scientists have about the basic income evidence?
+- A. Lack of rigorous monitoring
+- B. No control groups
+- C. The payment amount is too high
+- D. Difficulty drawing firm conclusions
 
 **答案：** C
 **文中依據：** "lack of rigorous monitoring or the use of control groups makes it difficult to draw firm conclusions" — 金額從來唔係疑慮。
@@ -94,11 +94,11 @@ Others caution that short-term interventions can be destabilising unless they ar
 **⚠️陷阱：** A/B/D 全部有提。
 
 ### Q7（細節）
-正式試驗地點嘅威脅包括：
-- A. 地震
-- B. 薑種植園擴張＋非法採金
-- C. 旅遊過多
-- D. 火山爆發
+Threats at the full trial site include:
+- A. earthquakes
+- B. expansion of ginger plantations and illegal gold mining
+- C. too many tourists
+- D. volcanic eruptions
 
 **答案：** B
 **文中依據：** "under pressure from the expansion of ginger plantations and illegal gold mining"。
@@ -106,11 +106,11 @@ Others caution that short-term interventions can be destabilising unless they ar
 **⚠️陷阱：** A/D 無中生有。
 
 ### Q8（態度）
-Judith Klostermann 的態度是：
-- A. 完全支持立即推廣
-- B. 謹慎：需要更多證據，包括社會和環境風險
-- C. 反對一切援助
-- D. 認為無需研究
+What is Judith Klostermann's attitude?
+- A. She fully supports immediate expansion
+- B. She is cautious: more evidence is needed, including on social and environmental risks
+- C. She opposes all aid
+- D. She thinks research is unnecessary
 
 **答案：** B
 **文中依據：** "We really need evidence on these questions, including on social and environmental harms"。

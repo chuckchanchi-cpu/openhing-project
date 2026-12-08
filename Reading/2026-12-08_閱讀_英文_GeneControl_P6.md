@@ -16,11 +16,11 @@ Scientists say this tool is safer than cutting genes because there are no cuts a
 ## 閱讀理解（8 題・四選一）
 
 ### Q1（主旨）
-這篇文章主要講甚麼？
-- A. 如何煮健康食物
-- B. 一種新工具可以不剪開基因而把它開關
-- C. 肝臟的位置
-- D. 醫院的收費
+What is this article mainly about?
+- A. How to cook healthy food
+- B. A new tool that can turn genes on and off without cutting them
+- C. Where the liver is
+- D. Hospital fees
 
 **答案：** B
 **文中依據：** 第二段 "It can turn genes on and off without cutting them"。
@@ -28,11 +28,11 @@ Scientists say this tool is safer than cutting genes because there are no cuts a
 **⚠️陷阱：** C 只係例子。
 
 ### Q2（細節）
-Genes 在文中比喻成甚麼？
-- A. 一本指示的書
-- B. 一把剪刀
-- C. 一顆藥
-- D. 一部電腦
+In the article, genes are compared to:
+- A. a book of instructions
+- B. a pair of scissors
+- C. a pill
+- D. a computer
 
 **答案：** A
 **文中依據：** "Genes are like a book of instructions"。
@@ -40,11 +40,11 @@ Genes 在文中比喻成甚麼？
 **⚠️陷阱：** 剪刀係舊方法。
 
 ### Q3（詞義）
-"bookmark" 在文中比喻：
-- A. 撕走一頁
-- B. 做記號（開關基因）而不破壞書頁
-- C. 焚書
-- D. 買書
+In the article, "bookmark" is a metaphor for:
+- A. tearing out a page
+- B. marking the page (switching genes on and off) without destroying the book
+- C. burning the book
+- D. buying a book
 
 **答案：** B
 **文中依據：** "It is like using a bookmark instead of tearing out a page" — 對比剪開基因。
@@ -52,11 +52,11 @@ Genes 在文中比喻成甚麼？
 **⚠️陷阱：** A 恰好係反面。
 
 ### Q4（數字）
-乙肝患者全球約：
-- A. 250 萬
-- B. 2.5 億
-- C. 25 億
-- D. 97 個
+About how many people worldwide have hepatitis B?
+- A. 2.5 million
+- B. 250 million
+- C. 2.5 billion
+- D. 97
 
 **答案：** B
 **文中依據：** "more than 250 million people"（250 million＝2.5 億）。
@@ -64,8 +64,8 @@ Genes 在文中比喻成甚麼？
 **⚠️陷阱：** 97 係百分比，唔係人數。
 
 ### Q5（細節）
-新工具在測試中的效果是停止了幾多百分比的病毒？
-- A. 97–99%
+In the test, what percentage of the virus did the new tool stop?
+- A. 97-99%
 - B. 50%
 - C. 100%
 - D. 25%
@@ -76,11 +76,11 @@ Genes 在文中比喻成甚麼？
 **⚠️陷阱：** 唔好答 100%（絕對化陷阱）。
 
 ### Q6（逆向・NOT）
-下列哪項**不是**新工具的好處？
-- A. 不用剪開基因
-- B. 只需一次治療
-- C. 完全治好所有疾病
-- D. 沒有安全問題
+Which of the following is NOT an advantage of the new tool?
+- A. It does not cut genes
+- B. It needs only one treatment
+- C. It cures all diseases completely
+- D. It has no safety problems
 
 **答案：** C
 **文中依據：** 文中只話「may help」未來可能幫到其他病 — 唔係「完全治好所有疾病」。
@@ -88,11 +88,11 @@ Genes 在文中比喻成甚麼？
 **⚠️陷阱：** A/B/D 全部有提。
 
 ### Q7（推論）
-為甚麼科學家說新工具比剪基因安全？
-- A. 因為不用開刀、沒有切口風險
-- B. 因為較便宜
-- C. 因為較快
-- D. 因為政府批准
+Why do scientists say the new tool is safer than cutting genes?
+- A. Because there are no cuts and no risks
+- B. Because it is cheaper
+- C. Because it is faster
+- D. Because the government approves it
 
 **答案：** A
 **文中依據：** "safer than cutting genes because there are no cuts and no risks"。
@@ -100,11 +100,11 @@ Genes 在文中比喻成甚麼？
 **⚠️陷阱：** B/C 文中冇講。
 
 ### Q8（深層/主旨延伸）
-作者最後話「Gene science is giving people new hope」想表達：
-- A. 基因科學毫無用處
-- B. 基因科學為健康帶來新希望
-- C. 基因科學很危險
-- D. 基因科學只關醫生事
+What does "Gene science is giving people new hope" express?
+- A. Gene science is useless
+- B. Gene science brings new hope for health
+- C. Gene science is dangerous
+- D. Gene science only concerns doctors
 
 **答案：** B
 **文中依據：** 結句直接點題。
